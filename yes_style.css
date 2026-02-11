@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+:root {
+    --ink: #1c0b13;
+    --rose: #ff3b6f;
+    --rose-dark: #c81b4f;
+    --peach: #ffcfb7;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 32px 16px 48px;
+    background:
+        radial-gradient(circle at top right, rgba(255, 207, 183, 0.5), transparent 50%),
+        radial-gradient(circle at bottom left, rgba(255, 59, 111, 0.15), transparent 45%),
+        linear-gradient(135deg, #fff6ef 0%, #ffe6ee 100%);
+    font-family: "Nunito", sans-serif;
+    color: var(--ink);
+}
+
+.container {
+    text-align: center;
+    max-width: 860px;
+    width: 100%;
+}
+
+.header_text {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2.4rem, 4vw, 3.4rem);
+    color: var(--rose-dark);
+    margin-bottom: 8px;
+}
+
+.sub_text {
+    font-size: 1.1rem;
+    color: rgba(28, 11, 19, 0.7);
+    margin: 0 0 18px;
+}
+
+.bg-music {
+    display: none;
+}
+
+.music-player {
+    width: min(360px, 85vw);
+    margin: 0 auto 24px;
+}
+
+.moments {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.moment-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 18px;
+    padding: 12px;
+    box-shadow: 0 18px 30px rgba(28, 11, 19, 0.15);
+}
+
+.moment-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    display: block;
+}
+
+.video-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 12px;
+    box-shadow: 0 18px 30px rgba(28, 11, 19, 0.15);
+    margin: 0 auto 24px;
+    width: min(560px, 90vw);
+}
+
+.video-card video {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    display: block;
+}
+
+.promise-card {
+    margin: 0 auto;
+    padding: 20px 24px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: 0 18px 30px rgba(28, 11, 19, 0.15);
+    max-width: 560px;
+}
+
+.promise-card h2 {
+    margin: 0 0 8px;
+    color: var(--rose-dark);
+    font-family: "Playfair Display", serif;
+}
+
+.promise-card p {
+    margin: 0;
+    line-height: 1.6;
+    color: rgba(28, 11, 19, 0.75);
+}
